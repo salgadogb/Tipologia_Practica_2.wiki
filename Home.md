@@ -36,6 +36,6 @@ Las operaciones a realizar a través de RStudio, son las siguientes:
      6.	Modelización y Predicción. 
 
           6.1	Machine Learning: 'RTexTools'
-          6.2	Recta de regresión
+          6.2	Recta de regresión y pruebas de normalidad
 
 
