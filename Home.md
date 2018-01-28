@@ -31,11 +31,8 @@ Las operaciones a realizar a través de RStudio, son las siguientes:
 
           5.1.	Representación de las valoraciones por sectores
           5.2.	Gráfico dinámico: 'highchart'
-          5.3.	Otros gráficos: histograma y boxplot.
-
+         
      6.	Modelización y Predicción. 
 
           6.1	Machine Learning: 'RTexTools'
-          6.2	Recta de regresión y pruebas de normalidad
-
-
+          
